@@ -3,4 +3,4 @@
 ## Mechanisms
 
 - [[Cooperative friendship discovery mechanism]]
- - [[Friendship certificate]]
+  - [[Friendship certificate]]
