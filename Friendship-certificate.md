@@ -1,3 +1,7 @@
+# Background
+
+This concept is designed for the implementation of [[cooperative friendship discovery]].
+
 # Algorithms
 
 # Payload Structure
