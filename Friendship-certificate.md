@@ -17,7 +17,7 @@ FriendId: jackworks
 END-Maskbook-FriendshipCertificate-PAYLOAD
 ```
 
-## Input for ECDHE_Enc
+## Input for ECDH_Enc
 
 ```
 BEGIN-Maskbook-FriendshipCertificate-PAYLOAD
