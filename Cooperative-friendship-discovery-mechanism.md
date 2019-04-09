@@ -12,7 +12,7 @@ It can be difficult for the Maskbook installation of Alice to notice that Bob is
 - Bob sign the certificate with his private key (`B.pri`).
 - Bob generate un ephemeral EC keypair (`E`).
 - Bob encrypt the signed certificate via ECDHE with `E.pri` and `A.pub`.
-- Bob send the signed certificate payload (`E.pub + ECDHE_Enc(C, E.pri, A.pub)`) to un cache node.
+- Bob send the signed certificate payload (`E.pub + ECDH_Enc(C, E.pri, A.pub)`) to un cache node.
 - Alice periodically pull certificates from the cache nodes.
 - Alice decrypt the certificates and read their profiles to find friends.
 
