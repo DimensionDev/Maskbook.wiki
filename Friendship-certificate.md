@@ -2,15 +2,29 @@
 
 # Payload Structure
 
-## Input for ECDHE_enc
+## Input for EC_Sign
 
 ```
 BEGIN-Maskbook-FriendshipCertificate-PAYLOAD
 Network: Facebook~2019
 Time: 1554808298340
-JeSuis: neruthes.d5e2f043
-HeIs: jackworks
+MyId: neruthes.d5e2f043
+FriendId: jackworks
 END-Maskbook-FriendshipCertificate-PAYLOAD
+```
+
+## Input for ECDHE_Enc
+
+```
+BEGIN-Maskbook-FriendshipCertificate-PAYLOAD
+Network: Facebook~2019
+Time: 1554808298340
+MyId: neruthes.d5e2f043
+FriendId: jackworks
+END-Maskbook-FriendshipCertificate-PAYLOAD
+BEGIN-Maskbook-Signature-PAYLOAD
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+END-Maskbook-Signature-PAYLOAD
 ```
 
 # Footnote
