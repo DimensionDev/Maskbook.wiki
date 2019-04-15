@@ -6,7 +6,7 @@ It can be difficult for the Maskbook installation of Alice to notice that Bob is
 
 # Procedure
 
-- Alice creates a encrypted post with Maskbook.
+- Alice creates an encrypted post with Maskbook.
 - Bob sees the post on their timeline.
 - Bob generates a [[friendship certificate]] (`Cert`) for Alice.
 - Bob signs the certificate with their private key (`B.pri`).
@@ -22,4 +22,4 @@ In this process, we want to guarantee that no third party would ever gain any kn
 
 As the receiver, Alice will not reveal any information.
 
-As the sender, Bob risks revealing information to third parties. To prevent such intelligence leak, Bob must take caution. 
+As the sender, Bob risks revealing information to third parties. To prevent such intelligence leak, Bob must take caution. In this case, Bob will allow third parties notice that Alice is receiving a friendship certificate, but third parties will not be able to figure out who exactly the sender is. This might be enough, for now.
