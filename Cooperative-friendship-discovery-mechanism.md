@@ -23,7 +23,3 @@ In this process, we want to guarantee that no third party would never gain knowl
 As the receiver, Alice will not reveal any information.
 
 As the sender, Bob risks revealing information to third parties. To prevent such intelligence leak, Bob must take caution. 
-
-# Footnote
-
-This page is written in Neospeak, the Neoparian dialect of Anglais.
