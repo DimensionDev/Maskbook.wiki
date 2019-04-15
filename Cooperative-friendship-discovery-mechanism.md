@@ -18,7 +18,7 @@ It can be difficult for the Maskbook installation of Alice to notice that Bob is
 
 # Friends List Visibility Preference
 
-In this process, we want to guarantee that no third party would never gain knowledge about the existence of friendship between Alice and Bob, in due respect to their rights to set and update their friends list visibility preferences.
+In this process, we want to guarantee that no third party would ever gain any knowledge about the existence of friendship between Alice and Bob, in due respect to their rights to set and update their friends list visibility preferences.
 
 As the receiver, Alice will not reveal any information.
 
