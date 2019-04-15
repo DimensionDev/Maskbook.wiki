@@ -29,4 +29,6 @@ Tutorial guide consist of several parts:
 - S1: Please log in
 - S2: 
 
-## Footnote
+# Footnote
+
+This page is written in Neospeak, the Neoparian dialect of Anglais.
