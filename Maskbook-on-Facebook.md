@@ -31,6 +31,11 @@ Dashboard will be in this state if there is no active combination between un Fac
 
 ## Tutorial Guide
 
+Tutorial guide will initiate in certain scenarios:
+
+- When the user launch `Connected Facebook Account` operation.
+- [to be added (?)]
+
 ### Structure
 
 Tutorial guide consist of several parts:
