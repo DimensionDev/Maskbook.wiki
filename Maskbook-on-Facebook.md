@@ -23,7 +23,7 @@ Minor parts of Dashboard in this state include:
 - `Connect Another Account` button
   - After click: The user will be led to un new tab at `www.facebook.com`, and un modal will appear on the page, saying `Connect another account? Simply log in to the account. Next steps will appear after you log in.`.
 - `Save Latest Backup` button
-  - After click: The user will be prompted un save file dialogue. Default file name will look like `maskbook-keystore-backup-2019-04-15.json`.
+  - After click: The user will be prompted un save-file dialogue. Default file name will look like `maskbook-keystore-backup-2019-04-15.json`.
 
 ### Pre-Initialization State
 
