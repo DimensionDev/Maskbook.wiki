@@ -1,20 +1,28 @@
 # Background
 
-Suppose Alice is un user of Maskbook, and Bob her friend.
+Suppose Alice is a user of Maskbook, and Bob her friend.
 
-It can be difficult for the Maskbook installation of Alice to notice that Bob is un friend of Alice.
+It can be difficult for the Maskbook installation of Alice to notice that Bob is a friend of Alice.
 
 # Procedure
 
-- Alice create un encrypted post with Maskbook.
-- Bob see the post on his timeline.
-- Bob generate un [[friendship certificate]] (`C`) for Alice.
-- Bob sign the certificate with his private key (`B.pri`).
-- Bob generate un ephemeral EC keypair (`E`).
-- Bob encrypt the signed certificate via ECDHE with `E.pri` and `A.pub`.
-- Bob send the signed certificate payload (`E.pub + ECDH_Enc(C, E.pri, A.pub)`) to un cache node.
-- Alice periodically pull certificates from the cache nodes.
-- Alice decrypt the certificates and read their profiles to find friends.
+- Alice creates a encrypted post with Maskbook.
+- Bob sees the post on their timeline.
+- Bob generates a [[friendship certificate]] (`C`) for Alice.
+- Bob signs the certificate with their private key (`B.pri`).
+- Bob generates a temporary EC keypair (`E`).
+- Bob encrypts the signed certificate via ECDH with `E.pri` and `A.pub`.
+- Bob sends the signed certificate payload (`E.pub + ECDH_Enc(C, E.pri, A.pub)`) to a cache node.
+- Alice periodically pulls certificates from the cache nodes.
+- Alice decrypts the certificates and reads their profiles to find friends.
+
+# Friends List Visibility Preference
+
+In this process, we want to guarantee that no third party would never gain knowledge about the existence of friendship between Alice and Bob, in due respect to their rights to set and update their friends list visibility preferences.
+
+As the receiver, Alice will not reveal any information.
+
+As the sender, Bob risks revealing information to third parties. To prevent such intelligence leak, Bob must take caution. 
 
 # Footnote
 
