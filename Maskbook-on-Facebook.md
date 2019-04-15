@@ -43,4 +43,12 @@ Tutorial guide will initiate in certain scenarios:
 Tutorial guide consists of several parts:
 
 - S1: Please log in
-- S2: 
+- S2: How to post
+- S3: Backup
+- S4: Verify account ownership
+  - S4a: Share a post
+    - (can switch to S4b)
+  - S4b: Add to bio
+    - (can switch to S4a)
+- S5: Congratulations (todo)
+
