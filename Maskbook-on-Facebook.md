@@ -12,9 +12,9 @@ Dashboard is always accessible via extension bar menu. The first item in the men
 
 ### Post-Initialization State
 
-Dashboard will be in this state if there is at least 1 active combination between un Facebook account and un keypair in the local database.
+Dashboard will be in this state if there is at least 1 active combination between a Facebook account and a keypair in the local database.
 
-In this state, the major part of Dashboard is a list of connected accounts. Since there is practically no way to instantly verify the validity of the connection which was previously stored locally, here we will not check the validity but leave all stored connections in the list.
+In this state, the major part of Dashboard is a list of accounts which have active keypair connections. Since there is practically no way to instantly verify the validity of a connection which was previously stored locally, here we will not check the validity but show all stored connections in the list.
 
 However, since one Facebook account can only have one valid keypair connection, the latest binding always overrides the previous one.
 
