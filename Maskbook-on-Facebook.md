@@ -39,7 +39,7 @@ Tutorial guide will initiate when:
 
 ### Structure
 
-Tutorial guide consists of several parts:
+Tutorial guide consists of several steps:
 
 - S1: Please log in
 - S2: How to post
@@ -51,3 +51,4 @@ Tutorial guide consists of several parts:
     - (can switch to S4a)
 - S5: Congratulations (todo)
 
+Note: S4a and S4b are 2 different states of S4.
