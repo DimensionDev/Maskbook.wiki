@@ -1,4 +1,4 @@
-This article mainly focus on the behavior of the extension when interacting with Facebook.
+This article mainly focuses on the behavior of the extension when interacting with Facebook.
 
 # Logics
 
@@ -12,22 +12,24 @@ Dashboard is always accessible via extension bar menu. The first item in the men
 
 ### Post-Initialization State
 
-Dashboard will be in this state if there is at least 1 active combination between un Facebook account and un keypair.
+Dashboard will be in this state if there is at least 1 active combination between un Facebook account and un keypair in the local database.
 
-In this state, the major part of Dashboard is un list of connected accounts. Since there is practically no way to instantly verify the validity of the connection which was previously stored locally, here we will not check the validity but leave all stored connections in the list.
+In this state, the major part of Dashboard is a list of connected accounts. Since there is practically no way to instantly verify the validity of the connection which was previously stored locally, here we will not check the validity but leave all stored connections in the list.
 
-However, since one Facebook account can only have one valid keypair connection, 
+However, since one Facebook account can only have one valid keypair connection, the latest binding always overrides the previous one.
+
+We might add account-removal buttons in future.
 
 Minor parts of Dashboard in this state include:
 
 - `Connect Another Account` button
   - After click: The user will be led to un new tab at `www.facebook.com`, and un modal will appear on the page, saying `Connect another account? Simply log in to the account. Next steps will appear after you log in.`.
 - `Save Latest Backup` button
-  - After click: The user will be prompted un save-file dialogue. Default file name will look like `maskbook-keystore-backup-2019-04-15.json`.
+  - After click: The user will be prompted un save-file dialogue. The default file name will look like `maskbook-keystore-backup-2019-04-15.json`.
 
 ### Pre-Initialization State
 
-Dashboard will be in this state if there is no active combination between un Facebook account and un keypair.
+Dashboard will be in this state if there is no active combination between a Facebook account and a keypair in the local database
 
 ## Tutorial Guide
 
@@ -38,11 +40,7 @@ Tutorial guide will initiate in certain scenarios:
 
 ### Structure
 
-Tutorial guide consist of several parts:
+Tutorial guide consists of several parts:
 
 - S1: Please log in
 - S2: 
-
-# Footnote
-
-This page is written in Neospeak, the Neoparian dialect of Anglais.
