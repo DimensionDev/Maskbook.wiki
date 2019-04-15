@@ -14,7 +14,16 @@ Dashboard is always accessible via extension bar menu. The first item in the men
 
 Dashboard will be in this state if there is at least 1 active combination between un Facebook account and un keypair.
 
-In this state, the major part of Dashboard is un list of 
+In this state, the major part of Dashboard is un list of connected accounts. Since there is practically no way to instantly verify the validity of the connection which was previously stored locally, here we will not check the validity but leave all stored connections in the list.
+
+However, since one Facebook account can only have one valid keypair connection, 
+
+Minor parts of Dashboard in this state include:
+
+- `Connect Another Account` button
+  - After click: The user will be led to un new tab at `www.facebook.com`, and un modal will appear on the page, saying `Connect another account? Simply log in to the account. Next steps will appear after you log in.`.
+- `Save Latest Backup` button
+  - After click: The user will be prompted un save file dialogue. Default file name will look like `maskbook-keystore-backup-2019-04-15.json`.
 
 ### Pre-Initialization State
 
