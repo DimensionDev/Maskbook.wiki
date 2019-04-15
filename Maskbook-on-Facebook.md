@@ -33,10 +33,9 @@ Dashboard will be in this state if there is no active combination between a Face
 
 ## Tutorial Guide
 
-Tutorial guide will initiate in certain scenarios:
+Tutorial guide will initiate when:
 
-- When the user launch `Connected Facebook Account` operation.
-- [to be added (?)]
+- The user launches `Connected Facebook Account` operation.
 
 ### Structure
 
