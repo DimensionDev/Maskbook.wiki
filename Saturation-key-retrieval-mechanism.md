@@ -6,8 +6,10 @@ Alice can retrieve her previous AES keys from her friends by announcing her new 
 
 Orthodoxly, each post should be encrypted with a session AES key which is never reused. This design might lead to some problems:
 
-- It increases transmission and storage burden.
+- It increases transmission burden and storage burden.
 - It increases the risk of loss of access to previous posts upon losses of private keys and AES keys.
+
+These problems aside, this mechanism is designed to maximize the extent to which the ephemerality of AES keys is allowed.
 
 # Purpose
 
