@@ -7,3 +7,5 @@ In order to expedite the process in which friends get latest AES keys, AES keys 
 # Keeping
 
 # Transmission
+
+# Authentication
