@@ -4,7 +4,7 @@ Alice can retrieve her previous AES keys from her friends by announcing her new 
 
 # Background
 
-Orthodoxly, every post should be encrypted with an AES key which is never reused for another post. This design might lead to some problems:
+Orthodoxly, every post should be encrypted with an AES key which is never reused for another post. In comparison to reusing AES keys, following the cryptographic dogma might lead to some problems:
 
 - It increases transmission burden and storage burden.
 - It increases the risk of loss of access to previous posts upon losses of private keys and AES keys.
