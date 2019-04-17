@@ -1,6 +1,6 @@
 # Background
 
-This concept is designed for the implementation of [[cooperative friendship discovery mechanism]].
+This concept is designed for the implementation of [[cooperative friendship discovery mechanism]] and [[saturation key retrieval mechanism]].
 
 # Algorithms
 
