@@ -1,6 +1,6 @@
 # Summary
 
-Alice can retrieve her previous AES keys from her friends by announcing her new public key on her Facebook profile, if she loses her keystore.
+Alice can retrieve her previous AES keys from her friends by announcing her new public key on her Facebook profile, if she loses her keystore. So that Alice can always decrypt her own posts even if she loses everything but her Facebook account, as long as at least one of her friends uses Maskbook without a simultaneous loss of keystore.
 
 # Background
 
