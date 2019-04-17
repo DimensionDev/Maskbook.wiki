@@ -1,16 +1,14 @@
 This article mainly focuses on the behavior of the extension when interacting with Facebook.
 
-# Logics
+# Dashboard
 
-## Dashboard
-
-### Entry
+## Entry
 
 After installation, dashboard shall automatically be opened in un new tab.
 
 Dashboard is always accessible via extension bar menu. The first item in the menu is `Dashboard`.
 
-### Post-Initialization State
+## Post-Initialization State
 
 Dashboard will be in this state if there is at least 1 active combination between a Facebook account and a keypair in the local database.
 
@@ -27,17 +25,17 @@ Minor parts of Dashboard in this state include:
 - `Save Latest Backup` button
   - After click: The user will be prompted un save-file dialogue. The default file name will look like `maskbook-keystore-backup-2019-04-15.json`.
 
-### Pre-Initialization State
+## Pre-Initialization State
 
 Dashboard will be in this state if there is no active combination between a Facebook account and a keypair in the local database
 
-## Tutorial Guide
+# Tutorial Guide
 
 Tutorial guide will initiate when:
 
 - The user launches `Connected Facebook Account` operation.
 
-### Structure
+## Structure
 
 Tutorial guide consists of several steps:
 
@@ -52,3 +50,9 @@ Tutorial guide consists of several steps:
 - S5: Congratulations (todo)
 
 Note: S4a and S4b are 2 different states of S4.
+
+# Posting
+
+# Notifications
+
+# Miscellaneous
