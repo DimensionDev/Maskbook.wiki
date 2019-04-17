@@ -1,6 +1,14 @@
+# Summary
+
+Bob, as a friend of Alice, is automatically granted the right to get the AES keys which can decrypt the posts of Alice, because Alice told the world that whoever that can prove their ownership of the Facebook account of Bob can get them.
+
+Siri, as a friend of Alice, will notify Alice their friendship if Alice fails to notice that.
+
 # Background
 
 This concept is designed for the implementation of [[cooperative friendship discovery mechanism]] and [[saturation key retrieval mechanism]].
+
+# Purpose
 
 # Algorithms
 
