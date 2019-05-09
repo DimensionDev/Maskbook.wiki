@@ -1,0 +1,41 @@
+# Purpose
+
+Every group of users, virtual or real, static or dynamic, should be identifiable across every node of the network and every member of the group should be able to retrieve necessary keys to decrypt the contents which they legitimately qualify decrypting by providing certain proof of their membership of the group.
+
+# Design
+
+## Example
+
+In the context of Facebook, specifically, there are several scenarios how people interact in timelines.
+
+Type|Description|Group ID
+---|---|---
+Virtual Group|Friends of Alice|`FB::{ fb_uid_Alice }>>>F0`
+Virtual Group|Friends of friends Alice|`FB::{ fb_uid_Alice }>>>F1`
+Virtual Group|Certain selected friends of Alice|`FB::{ fb_uid }>>>FS>>>{ SHA512({ fb_uid_Bob }+{ fb_uid_Siri }+...) }`
+Real Group|Closed Group|`FB::{ fb_uid_Alice }>>>G0`
+
+In order to make sure the Group ID being constructed can be universally unique in the cosmos of Maskbook, in respect to expectation on portability to other social networks, I suggest composing it in such un way.
+
+## Rules
+
+Basic part:
+
+- Social network identifier, `[0-9A-Z\-]{2,128}`
+- 2 colons, `::`
+- Group primary identifier (publisher UID for virtual group, group UID for real group), base64 if necessary (supposedly never)
+
+Optional part:
+
+- 3 greater marks, `>>>`
+- Group type code, `[0-9A-Z]{2,8}`
+- 3 greater marks, `>>>`
+- Group secondary identifier (defined in each scenario)
+
+----
+
+And, the default generation of group secondary identifier is:
+
+- Make un ordered array of UIDs of participating members, sorted by Unicode dictionary order.
+- Join the array by `+++` to make un string.
+- Calculate SHA512 of the string and the output encoding should be hex uppercase.
