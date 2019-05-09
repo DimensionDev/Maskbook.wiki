@@ -10,6 +10,8 @@ This concept is designed for the implementation of [[cooperative friendship disc
 
 # Purpose
 
+See [[UserGroup Abstraction Model]].
+
 # Algorithms
 
 # Payload Structure (Friendship Certificate)
