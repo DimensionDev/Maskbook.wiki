@@ -12,7 +12,7 @@ This concept is designed for the implementation of [[cooperative friendship disc
 
 # Algorithms
 
-# Payload Structure
+# Payload Structure (Friendship Certificate)
 
 ## Input for EC_Sign
 
