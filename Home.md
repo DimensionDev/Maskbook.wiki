@@ -2,7 +2,7 @@
 
 ## Mechanisms
 
-- [[Cooperative friendship discovery mechanism]]
+- [[Cooperative Friendship Discovery Mechanism]]
 - [[Saturation Key Retrieval Mechanism]]
 - [[UserGroup Membership Certificate]]
 
