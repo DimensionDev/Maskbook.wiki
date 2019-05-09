@@ -3,8 +3,8 @@
 ## Mechanisms
 
 - [[Cooperative friendship discovery mechanism]]
-- [[Saturation key retrieval mechanism]]
-- [[Friendship certificate]]
+- [[Saturation Key Retrieval Mechanism]]
+- [[UserGroup Membership Certificate]]
 
 ## Interaction Design
 
