@@ -15,7 +15,7 @@ Virtual Group|Friends of friends Alice|`FB::{ fb_uid_Alice }>>>F1`
 Virtual Group|Certain selected friends of Alice|`FB::{ fb_uid_Alice }>>>FS>>>{ SHA512({ fb_uid_Bob }+{ fb_uid_Siri }+...) }`
 Real Group|Closed Group|`FB::{ fb_uid_Group }>>>G0`
 
-In order to make sure the Group ID being constructed can be universally unique in the cosmos of Maskbook, in respect to expectation on portability to other social networks, I suggest composing it in such un way.
+In order to make sure the Group ID being constructed can be universally unique in the cosmos of Maskbook, in respect to expectation on portability to other social networks, I suggest composing it in such a way.
 
 ## Rules
 
@@ -34,8 +34,8 @@ In order to make sure the Group ID being constructed can be universally unique i
 
 ### Default Generation of Group Secondary Identifier
 
-- Make un ordered array of UIDs of participating members, sorted by Unicode dictionary order.
-- Join the array by `+++` to make un string.
+- Make an ordered array of UIDs of participating members, sorted by Unicode dictionary order.
+- Join the array by `+++` to make a string.
 - Calculate SHA512 of the string and the output encoding should be hex uppercase.
 
 # Authority
