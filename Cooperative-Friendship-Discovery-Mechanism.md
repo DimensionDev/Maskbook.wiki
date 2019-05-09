@@ -8,7 +8,7 @@ It can be difficult for the Maskbook installation of Alice to notice that Bob is
 
 - Alice creates an encrypted post with Maskbook.
 - Bob sees the post on their timeline.
-- Bob generates a [[friendship certificate]] (`Cert`) for Alice.
+- Bob generates a [[UserGroup Membership Certificate]] (`Cert`) for Alice.
 - Bob signs the certificate with their private key (`B.pri`).
 - Bob generates a temporary EC keypair (`E`).
 - Bob encrypts the signed certificate via ECDH with `E.pri` and `A.pub`.
