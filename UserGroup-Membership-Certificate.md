@@ -40,7 +40,3 @@ BEGIN-Maskbook-Signature-PAYLOAD
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 END-Maskbook-Signature-PAYLOAD
 ```
-
-# Footnote
-
-This page is written in Neospeak, the Neoparian dialect of Anglais.
