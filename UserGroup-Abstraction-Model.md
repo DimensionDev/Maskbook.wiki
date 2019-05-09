@@ -19,20 +19,20 @@ In order to make sure the Group ID being constructed can be universally unique i
 
 ## Rules
 
-Basic parts include:
+### Basic Parts
 
 - Social network identifier, `[0-9A-Z\-]{2,128}`
 - 2 colons, `::`
 - Group primary identifier (publisher UID for virtual group, group UID for real group), base64 if necessary (supposedly never)
 
-Optional parts include:
+### Optional Parts
 
 - 3 greater marks, `>>>`
 - Group type code, `[0-9A-Z]{2,8}`
 - 3 greater marks, `>>>`
 - Group secondary identifier (defined in each scenario)
 
-And, the default generation of group secondary identifier is:
+### Default Generation of Group Secondary Identifier
 
 - Make un ordered array of UIDs of participating members, sorted by Unicode dictionary order.
 - Join the array by `+++` to make un string.
