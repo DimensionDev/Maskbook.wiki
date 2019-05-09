@@ -39,3 +39,7 @@ And, the default generation of group secondary identifier is:
 - Make un ordered array of UIDs of participating members, sorted by Unicode dictionary order.
 - Join the array by `+++` to make un string.
 - Calculate SHA512 of the string and the output encoding should be hex uppercase.
+
+# Authority
+
+Every UserGroup must have at least 1 administrator who manage the issuance and revocation of membership of the UserGroup.
