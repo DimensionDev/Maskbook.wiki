@@ -13,7 +13,7 @@ Type|Description|Group ID
 Virtual Group|Friends of Alice|`FB::{ fb_uid_Alice }>>>F0`
 Virtual Group|Friends of friends Alice|`FB::{ fb_uid_Alice }>>>F1`
 Virtual Group|Certain selected friends of Alice|`FB::{ fb_uid }>>>FS>>>{ SHA512({ fb_uid_Bob }+{ fb_uid_Siri }+...) }`
-Real Group|Closed Group|`FB::{ fb_uid_Alice }>>>G0`
+Real Group|Closed Group|`FB::{ fb_uid_Group }>>>G0`
 
 In order to make sure the Group ID being constructed can be universally unique in the cosmos of Maskbook, in respect to expectation on portability to other social networks, I suggest composing it in such un way.
 
@@ -42,4 +42,7 @@ And, the default generation of group secondary identifier is:
 
 # Authority
 
-Every UserGroup must have at least 1 administrator who manage the issuance and revocation of membership of the UserGroup.
+Every UserGroup must have at least 1 administrator who manages the issuance and revocation of membership of the UserGroup. Each type of UserGroup may have their respective administrator selection policy.
+
+For example, F0 groups
+
