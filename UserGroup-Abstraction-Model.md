@@ -2,7 +2,7 @@
 
 Every group of users, virtual or real, static or dynamic, should be identifiable across every node of the network and every member of the group should be able to retrieve necessary keys to decrypt the contents which they legitimately qualify decrypting by providing certain proof of their membership of the group.
 
-# Design
+# Basics
 
 ## Example
 
@@ -12,7 +12,7 @@ Type|Description|Group ID
 ---|---|---
 Virtual Group|Friends of Alice|`FB::{ fb_uid_Alice }>>>F0`
 Virtual Group|Friends of friends Alice|`FB::{ fb_uid_Alice }>>>F1`
-Virtual Group|Certain selected friends of Alice|`FB::{ fb_uid }>>>FS>>>{ SHA512({ fb_uid_Bob }+{ fb_uid_Siri }+...) }`
+Virtual Group|Certain selected friends of Alice|`FB::{ fb_uid_Alice }>>>FS>>>{ SHA512({ fb_uid_Bob }+{ fb_uid_Siri }+...) }`
 Real Group|Closed Group|`FB::{ fb_uid_Group }>>>G0`
 
 In order to make sure the Group ID being constructed can be universally unique in the cosmos of Maskbook, in respect to expectation on portability to other social networks, I suggest composing it in such un way.
@@ -42,7 +42,12 @@ And, the default generation of group secondary identifier is:
 
 # Authority
 
-Every UserGroup must have at least 1 administrator who manages the issuance and revocation of membership of the UserGroup. Each type of UserGroup may have their respective administrator selection policy.
+Every UserGroup must have at least 1 administrator who manages the issuance and revocation of membership of the UserGroup. Each category of UserGroup may have their respective administrator selection policy.
 
-For example, F0 groups
+For example, the `F0` group of Alice is administered by and only by Alice herself, and a closed group is administered by its public administrators.
 
+The basic principle is, a group is administered by those who are publicly endorsed by the social network service to be eligible moderators of the group.
+
+# Change of Username
+
+Change of username may occur, although infrequent.
