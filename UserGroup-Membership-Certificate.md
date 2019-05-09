@@ -14,7 +14,7 @@ See [[UserGroup Abstraction Model]].
 
 # Algorithms
 
-# Payload Structure (Friendship Certificate)
+# Payload Structure (v1)
 
 ## Input for EC_Sign
 
@@ -36,6 +36,35 @@ Time: 1554808298340
 MyId: neruthes.d5e2f043
 FriendId: jackworks
 END-Maskbook-FriendshipCertificate-PAYLOAD
+BEGIN-Maskbook-Signature-PAYLOAD
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+END-Maskbook-Signature-PAYLOAD
+```
+
+# Payload Structure (v2)
+
+## Input for EC_Sign
+
+```
+BEGIN-Maskbook-UserGroupMembershipCertificate-PAYLOAD
+Network: Facebook~2019
+Time: 1554808298340
+UserGroupId: maskbookshanghai
+AdminId: neruthes.d5e2f043
+MemberId: jackworks
+END-Maskbook-UserGroupMembershipCertificate-PAYLOAD
+```
+
+## Input for ECDH_Enc
+
+```
+BEGIN-Maskbook-UserGroupMembershipCertificate-PAYLOAD
+Network: Facebook~2019
+Time: 1554808298340
+UserGroupId: maskbookshanghai
+AdminId: neruthes.d5e2f043
+MemberId: jackworks
+END-Maskbook-UserGroupMembershipCertificate-PAYLOAD
 BEGIN-Maskbook-Signature-PAYLOAD
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 END-Maskbook-Signature-PAYLOAD
