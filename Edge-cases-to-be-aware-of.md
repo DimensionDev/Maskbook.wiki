@@ -4,4 +4,4 @@ This is a list of edge cases that we should be aware of, when introducing featur
 
 # List
 
-- Username(the facebook identifier such as https://www.facebook.com/suji.yan.me ) changed by the user.
+- Username (the facebook identifier such as https://www.facebook.com/suji.yan.me ) changed by the user.
