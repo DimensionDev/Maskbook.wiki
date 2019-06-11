@@ -2,6 +2,8 @@
 
 Alice can retrieve her previous AES keys from her friends by announcing her new public key on her Facebook profile, if she loses her keystore. So that Alice can always decrypt her own posts even if she loses everything but her Facebook account, as long as at least one of her friends uses Maskbook without a simultaneous loss of keystore.
 
+This may extend to support her friends who would like to retrieve her previous AES keys from her friends, by presenting a valid friendship certificate from Alice.
+
 # Background
 
 Orthodoxly, every post should be encrypted with an AES key which is never reused for another post. In comparison to reusing AES keys, following the cryptographic dogma might lead to some problems:
