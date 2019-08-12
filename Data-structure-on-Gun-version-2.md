@@ -1,34 +1,34 @@
-# Why Maskbook design the data structure like this?
+# Why Maskbook designs the data structure this way?
 
 ## Design goals
 
 ### Not enumerable
 
-Attacker can not enumerate all related nodes from the database.
+The attacker can not enumerate all related nodes from the database.
 
 ### Anti-cracking
 
-Attacker can not find out real-world information from the database.
+The attacker can not find out real-world information from the database.
 
 e.g. `base64(content)` is bad because it can be decoded and restore the content easily.
 
 ### Anti-censor
 
-Attacker can not check if an information is encoded and encrypted in the database.
+The attacker can not check if a piece of information is encoded and encrypted in the database.
 
 e.g. md5(content) is bad because if Sauron already knows the content, he can check if `md5(content)` is in the database.
 
 ### Friendly calculation cost
 
-User's computer can not afford too many crypto calculation. We need to limit the calculation cost in a reasonable size.
+User's computer can not afford too many crypto calculations. We need to limit the calculation cost in a reasonable size.
 
 ### Anti-Denial of service
 
-Attacker can not make our service down.
+The attacker can not make our service down.
 
-Attacker can do these things:
+The attacker can do these things:
 
--   Remove / overwrite valid data
+-   Remove/overwrite valid data
 -   Push too many useless data
 
 ## How we store people's data
@@ -46,14 +46,14 @@ Attacker can do these things:
 -   [x] Anti-cracking
     -   OK, after the hash, it is not quite possible to restore the original PersonIdentifier
 -   [ ] Anti-censor
-    -   No. Because the only information required for a normal user who want to query data is the PersonIdentifier.
+    -   No. Because the only information required for a normal user who wants to query data is the PersonIdentifier.
     -   And the PersonIdentifier is public data. So it must be verifiable by the PersonIdentifier.
-    -   If you excepts key distribution under a danger environment, this is not a good way to do.
+    -   If you except key distribution under a danger environment, this is not a good way to do.
 -   [x] Friendly calculation cost
     -   OK, hash once, get the key.
 -   [ ] Anti-Denial of service
     -   No. Not possible if we allow users to change another public/private key pair.
-    -   As a remedy, every time a user verify others public key, they will publish it agian on the gun.
+    -   As a remedy, every time a user verify others public key, they will publish it again on the gun.
     -   But it can not prevent continuously pollution.
 
 ## How we store posts' keys
