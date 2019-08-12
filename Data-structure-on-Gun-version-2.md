@@ -1,5 +1,16 @@
 # Why Maskbook designs the data structure this way?
 
+```ts
+type PersonOnGun = { proofPostId: string }
+type SharedAESKey = { encryptedKey: string; salt: string }
+interface PostOnGun {
+    [cutNBitsFromFront_hash_ReceiversPublicKey: string]: SharedAESKey[]
+}
+export interface ApplicationStateInGunVersion2 {
+    [sha512_base64_PersonIdentifier_OR_sha512_base64_PostSalt: string]: PersonOnGun | PostOnGun
+}
+```
+
 ## Design goals
 
 ### Not enumerable
