@@ -4,7 +4,7 @@ This article mainly focuses on the behavior of the extension when interacting wi
 
 ## Entry
 
-After installation, dashboard shall automatically be opened in un new tab.
+After installation, dashboard shall automatically be opened in a new tab.
 
 Dashboard is always accessible via extension bar menu. The first item in the menu is `Dashboard`.
 
@@ -21,7 +21,7 @@ We might add account-removal buttons in future.
 Minor parts of Dashboard in this state include:
 
 - `Connect Another Account` button
-  - After click: The user will be led to un new tab at `www.facebook.com`, and un modal will appear on the page, saying `Connect another account? Simply log in to the account. Next steps will appear after you log in.`.
+  - After click: The user will be led to un new tab at `www.facebook.com`, and a modal will appear on the page, saying `Connect another account? Simply log in to the account. Next steps will appear after you log in.`.
 - `Save Latest Backup` button
   - After click: The user will be prompted un save-file dialogue. The default file name will look like `maskbook-keystore-backup-2019-04-15.json`.
 
