@@ -8,12 +8,12 @@ Every group of users, virtual or real, static or dynamic, should be identifiable
 
 In the context of Facebook, specifically, there are several scenarios how people interact in timelines.
 
-Type|Description|Group ID
----|---|---
-Virtual Group|Friends of Alice|`FB::{ fb_uid_Alice }>>>F0`
-Virtual Group|Friends of friends Alice|`FB::{ fb_uid_Alice }>>>F1`
-Virtual Group|Certain selected friends of Alice|`FB::{ fb_uid_Alice }>>>FS>>>{ SHA512({ fb_uid_Bob }+{ fb_uid_Siri }+...) }`
-Real Group|Closed Group|`FB::{ fb_uid_Group }>>>G0`
+Type|Description|Group ID|Group Identifier
+---|---|---|---
+Virtual Group|Friends of Alice|`FB::{ fb_uid_Alice }>>>F0`|`group:facebook.com/fb_uid_Alice/_default_friends_group_`
+Virtual Group|Friends of friends Alice|`FB::{ fb_uid_Alice }>>>F1`|N/A
+Virtual Group|Certain selected friends of Alice|`FB::{ fb_uid_Alice }>>>FS>>>{ SHA512({ fb_uid_Bob }+{ fb_uid_Siri }+...) }`|`group:facebook.com/fb_uid_Alice/a_random_uuid`<br />(not using hash)
+Real Group|Closed Group|`FB::{ fb_uid_Group }>>>G0`|`group:facebook.com/fb_uid_Group`
 
 In order to make sure the Group ID being constructed can be universally unique in the cosmos of Maskbook, in respect to expectation on portability to other social networks, I suggest composing it in such a way.
 
