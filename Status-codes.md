@@ -8,7 +8,7 @@ This article includes a list of status code ranges which are allocated to differ
 
 Third-party components can report status codes as well. In our system, their status codes are prefixed with the namespace of the component.
 
-See [[Status codes/Namespaces]] for details.
+See [[Status codes: Namespaces]] for details.
 
 # Ranges
 
@@ -23,4 +23,4 @@ From | To | Component
 80000 | 300000 | SNS-specific codes
 300000 | - | Unallocated
 
-See [[Status codes/Micro ranges]] for micro ranges of each macro range.
+See [[Status codes: Micro ranges]] for micro ranges of each macro range.
