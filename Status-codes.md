@@ -23,4 +23,4 @@ From | To | Component
 80000 | 300000 | SNS-specific codes
 300000 | - | Unallocated
 
-See [[Status codes/Micro Ranges]] for micro ranges of each macro range.
+See [[Status codes/Micro ranges]] for micro ranges of each macro range.
