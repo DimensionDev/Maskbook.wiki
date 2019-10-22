@@ -1,4 +1,4 @@
-# Payload in Maskbook
+# Post Payload
 
 ## Background
 
@@ -64,3 +64,9 @@ This version is introduced as the first formal version of Maskbook.
 ### Alpha -41 and Alpha -42
 
 This payload is used when Maskbook is in the internal test. Maskbook is no longer recognize these two versions anymore.
+
+# Comment payload
+
+🎶2/4|`encrypted_comment`:||
+
+`encrypted_comment`: The encrypted comment content.
