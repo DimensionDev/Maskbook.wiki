@@ -10,6 +10,7 @@ In the context of Facebook, specifically, there are several scenarios how people
 
 Type|Description|Data-Exchange Group ID (DEGID)|Internal Group Identifier (IGI)
 ---|---|---|---
+Virtual Group|Everyone on `facebook.com`|`facebook.com::*`
 Virtual Group|Friends of Alice|`facebook.com::{ fb_uid_Alice }>>>F0`|`group:facebook.com/fb_uid_Alice/_default_friends_group_`
 Virtual Group|Friends of friends Alice|`facebook.com::{ fb_uid_Alice }>>>F1`|N/A
 Virtual Group|Certain selected friends of Alice|`facebook.com::{ fb_uid_Alice }>>>FS>>>{ SHA512({ fb_uid_Bob }+{ fb_uid_Siri }+...) }`|`group:facebook.com/fb_uid_Alice/a_random_uuid`<br />(not using hash)
