@@ -1,4 +1,4 @@
-The design of customizable Maskbook UI is inspried by the theme system of [Material-UI](https://material-ui.com/).
+The design of customizable Maskbook UI is inspired by the theme system of [Material-UI](https://material-ui.com/).
 
 Components will accept CSS overwrite by the `classes` attribute, Props overwrite by the `InnerComponentNameProps` attribute, Component replacement by the `InnerComponentNameComponent`.
 
@@ -18,7 +18,7 @@ failedComponent?: React.ComponentType<FailedProps>
 
 ## With SocialNetworkProvider
 
-If you're using default implementation of `injectCommentBox`, `injectComments` or `injectPostInspector`, you can theme the components in the following way.
+If you're using the default implementation of `injectCommentBox`, `injectComments` or `injectPostInspector`, you can theme the components in the following way.
 
 ```ts
 injectPostCommentsDefault(
