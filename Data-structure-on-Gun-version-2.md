@@ -71,11 +71,17 @@ The attacker can do these things:
 
 ```ts
 {
-    [key: cutNBitsFromFront(N, hash(salt))]: {
+    [key: networkHint + cutNBitsFromFront(N, hash(salt))]: {
         [key: cutNBitsFromFront(N2, hash(ReceiversPublicKey))]: SharedAESKey[]
     }
 }
 ```
+
+> NetworkHint is used to reduce the computational works.
+>
+> For Facebook, it is "" (historical reason).
+> For Twitter, it is "twitter-".
+> For any other network that doesn't have lots of users, use "anonymous-"
 
 ### Pros and cons
 
