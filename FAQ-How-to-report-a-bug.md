@@ -1,0 +1,1 @@
+Follow this link to report a bug: [Report Bug](https://github.com/DimensionDev/Maskbook/issues/new?template=bug.md&assignees=jack-works&projects=DimensionDev/Maskbook/3&title=%5BBug%5D%20&labels=Type%3A%20Bug).
