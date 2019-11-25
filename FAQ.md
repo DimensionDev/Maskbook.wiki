@@ -1,1 +1,1 @@
-- [[FAQ/How_to_report_a_bug]]
+- [[FAQ/How to report a bug]]
