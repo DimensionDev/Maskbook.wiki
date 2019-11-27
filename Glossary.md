@@ -1,5 +1,6 @@
 Phrase | Definition
 --- | ---
+Imouto | A member device in a Misakanet<sup>2</sup>.
 Maskwork | The protocol of Maskbook.
 Misakanet<sup>1</sup> | The synchronization mechanism of Maskbook.
 Misakanet<sup>2</sup> | An instance of Misakanet<sup>1</sup>, in which multiple devices synchronize with each other.
