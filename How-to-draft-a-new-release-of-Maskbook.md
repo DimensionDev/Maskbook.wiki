@@ -1,0 +1,78 @@
+It is strongly recommend to setup `git flow` (See Appendix A) to release Maskbook.
+
+# Draft a new release
+
+The new release will be based on the `master` branch. Let's assume the new version is 1.42.0.
+
+- Ensure the `master` branch and the `released` branch is up to date.
+- Run `git flow release start 1.42.0`
+- Change the project version to `1.42.0` in `package.json` and `src/manifest.json` then commit it (e.g.: https://github.com/DimensionDev/Maskbook/commit/fe8adb987d878eccb992d18d360eabc5b6be2986)
+- `git flow release publish` (Note: This doesn't "release" the next version)
+- Goto `https://github.com/DimensionDev/Maskbook/compare/release/1.42.0?expand=1` to create a pull request (target: `master`)
+- Copy the following template to the pull request details:
+
+```markdown
+# Chrome Web Store
+- [ ] Install as a new user, setup Facebook
+- [ ] Install as a new user, setup Twitter
+- [ ] Install as a new user, setup Facebook and Twitter
+- [ ] Setup in the last released version, then upgrade to this version (Can be omitted if there is nothing need to be "upgrade")
+- [ ] Install as a return user
+- [ ] Release on the Chrome Web Store
+
+# Firefox Addon
+- [ ] Install as a new user, setup Facebook
+- [ ] Install as a new user, setup Twitter
+- [ ] Install as a new user, setup Facebook and Twitter
+- [ ] Install as a return user
+- [ ] Setup in the last released version, then upgrade to this version (Can be omitted if there is nothing need to be "upgrade")
+- [ ] (Firefox for Android) Install as a new user, setup Facebook
+- [ ] (Firefox for Android) Install as a new user, setup Twitter
+- [ ] (Firefox for Android) Install as a new user, setup Facebook and Twitter
+- [ ] (Firefox for Android) Install as a return user
+- [ ] (Firefox for Android) Setup in the last released version, then upgrade to this version (Can be omitted if there is nothing need to be "upgrade")
+- [ ] Release on the Firefox Addon
+
+# Release on GitHub
+- [ ] changelog
+    - [ ] Release on Github
+```
+- Test the release. If there is any bug, fix it directly on the `release/1.42.0` branch.
+
+...TODO: complete this guide...
+
+# Draft a hotfix on the current tag
+
+The hotfix will be based on the `released` branch.
+
+...TODO: complete this guide...
+
+# Draft a new release for Android & iOS
+
+...TODO: complete this guide...
+
+# Appendix A: Setup `git flow`
+
+- Install git flow
+- Have `master`, `released` branch in your repo
+- `git flow init`
+
+```
+No branches exist yet. Base branches must be created now.
+Branch name for production releases: [master]
+############################################# ^ write "released" here
+Branch name for "next release" development: [develop]
+##################################################### ^ write "master" here
+How to name your supporting branch prefixes? 
+############################################# ^ press enter to use the default value
+Feature branches? [feature/]
+############################ ^ press enter to use the default value
+Release branches? [release/]
+############################ ^ press enter to use the default value
+Hotfix branches? [hotfix/]
+########################## ^ press enter to use the default value
+Support branches? [support/] 
+############################ ^ press enter to use the default value
+Version tag prefix? []
+####################### ^ write "v" here
+```
