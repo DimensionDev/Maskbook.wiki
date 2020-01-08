@@ -47,6 +47,11 @@ The new release will be based on the `master` branch. Let's assume the new versi
 - (Git flow will open an editor. Write the tag version: ) `1.42.0` (**DO NOT** add a "v" prefix! Then save the file.)
 - (On the `master` branch, run): `git push`
 - (On the `released` branch, run): `git push`
+- Wait for the CI task on the `released` branch complete. See https://github.com/DimensionDev/Maskbook/commits/released
+- Checkout the https://github.com/DimensionDev/Maskbook/releases page, edit the release, add change log to it.
+- Release it on the draft.
+- Download All compiled zip files.
+- To upload them to the store, see the *Appendix B*
 
 ...TODO: complete this guide...
 
