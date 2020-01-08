@@ -38,6 +38,15 @@ The new release will be based on the `master` branch. Let's assume the new versi
     - [ ] Release on Github
 ```
 - Test the release. If there is any bug, fix it directly on the `release/1.42.0` branch.
+- (...The step above may continue for days)
+- Ensure the `master` branch, `release/1.42.0` and the `released` branch is up to date.
+- **remove** the ./.git/hooks folder (because the commit linter will break the git flow CLI)
+- Ensure the npm package `conventional-changelog-cli` is installed globally on your machine to generate changelog (`npx` may work as well)
+- Run `conventional-changelog -p angular -r 0` to generate the change log. You may want to pipe it to the clipboard like `conventional-changelog -p angular -r 0 | clip`.
+- Run `git flow finish`
+- (Git flow will open an editor. Write the tag version: ) `1.42.0` (**DO NOT** add a "v" prefix! Then save the file.)
+- (On the `master` branch, run): `git push`
+- (On the `released` branch, run): `git push`
 
 ...TODO: complete this guide...
 
