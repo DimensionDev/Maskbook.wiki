@@ -1,4 +1,4 @@
-It is strongly recommend to setup `git flow` (See Appendix A) to release Maskbook.
+You should have `git flow` setuped (See Appendix A) to release Maskbook.
 
 # Draft a new release
 
@@ -7,7 +7,7 @@ The new release will be based on the `master` branch. Let's assume the new versi
 - Ensure the `master` branch and the `released` branch is up to date.
 - Run `git flow release start 1.42.0`
 - Change the project version to `1.42.0` in `package.json` and `src/manifest.json` then commit it (e.g.: https://github.com/DimensionDev/Maskbook/commit/fe8adb987d878eccb992d18d360eabc5b6be2986)
-- `git flow release publish` (Note: This doesn't "release" the next version)
+- `git flow release publish` (Note: This doesn't "release" the next version, it just upload the branch to GitHub)
 - Goto `https://github.com/DimensionDev/Maskbook/compare/release/1.42.0?expand=1` to create a pull request (target: `master`)
 - Copy the following template to the pull request details:
 
@@ -37,10 +37,10 @@ The new release will be based on the `master` branch. Let's assume the new versi
 - [ ] changelog
     - [ ] Release on Github
 ```
-- Test the release. If there is any bug, fix it directly on the `release/1.42.0` branch.
+- Test the release. If there is any bug, fix it directly on the `release/1.42.0` branch. Fixes will be included in master after the release finished.
 - (...The step above may continue for days)
 - Ensure the `master` branch, `release/1.42.0` and the `released` branch is up to date.
-- **remove** the ./.git/hooks folder (because the commit linter will break the git flow CLI)
+- **Remove** the ./.git/hooks folder (because the commit linter will break the git flow CLI)
 - Ensure the npm package `conventional-changelog-cli` is installed globally on your machine to generate changelog (`npx` may work as well)
 - Run `conventional-changelog -p angular -r 0` to generate the change log. You may want to pipe it to the clipboard like `conventional-changelog -p angular -r 0 | clip`.
 - Run `git flow finish`
@@ -48,8 +48,8 @@ The new release will be based on the `master` branch. Let's assume the new versi
 - (On the `master` branch, run): `git push`
 - (On the `released` branch, run): `git push`
 - Wait for the CI task on the `released` branch complete. See https://github.com/DimensionDev/Maskbook/commits/released
-- Checkout the https://github.com/DimensionDev/Maskbook/releases page, edit the release, add change log to it.
-- Release it on the draft.
+- Checkout the https://github.com/DimensionDev/Maskbook/releases page, edit the release, add changelog to it.
+- Release the draft.
 - Download All compiled zip files and source code zip.
 - To upload them to the store, see the *Appendix B*
 
