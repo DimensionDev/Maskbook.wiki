@@ -55,9 +55,26 @@ The new release will be based on the `master` branch. Let's assume the new versi
 
 # Draft a hotfix on the current tag
 
-The hotfix will be based on the `released` branch.
+The hotfix will be based on the `released` branch. Let's assume the new version is 1.42.1.
 
-...TODO: complete this guide...
+- Ensure the `master` branch and the `released` branch is up to date.
+- Run `git flow hotfix start 1.42.1`
+- Change the project version to `1.42.1` in `package.json` and `src/manifest.json` then commit it
+- `git flow hotfix publish`
+- Goto `https://github.com/DimensionDev/Maskbook/compare/hotfix/1.42.1?expand=1` to create a pull request (target: `released`)
+- Add bug fix directly on the `hotfix/1.42.1` branch.
+- (...The step above may continue for days)
+- Ensure the `master` branch, `hotfix/1.42.1` and the `released` branch is up to date.
+- **Remove** the ./.git/hooks folder (because the commit linter will break the git flow CLI)
+- Run `git flow finish`
+- (Git flow will open an editor. Write the tag version: ) `1.42.1` (**DO NOT** add a "v" prefix! Then save the file.)
+- (On the `master` branch, run): `git push`
+- (On the `released` branch, run): `git push`
+- Wait for the CI task on the `released` branch complete. See https://github.com/DimensionDev/Maskbook/commits/released
+- Checkout the https://github.com/DimensionDev/Maskbook/releases page, edit the release, add changelog to it.
+- Release the draft.
+- Download All compiled zip files and source code zip.
+- To upload them to the store, see the *Appendix B*
 
 # Draft a new release for Android & iOS
 
