@@ -66,7 +66,7 @@ The hotfix will be based on the `released` branch. Let's assume the new version 
 - (...The step above may continue for days)
 - Ensure the `master` branch, `hotfix/1.42.1` and the `released` branch is up to date.
 - **Remove** the ./.git/hooks folder (because the commit linter will break the git flow CLI)
-- Run `git flow finish`
+- Run `git flow hotfix finish 1.42.1`
 - (Git flow will open an editor. Write the tag version: ) `1.42.1` (**DO NOT** add a "v" prefix! Then save the file.)
 - (On the `master` branch, run): `git push`
 - (On the `released` branch, run): `git push`
