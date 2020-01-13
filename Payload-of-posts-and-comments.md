@@ -19,7 +19,7 @@ The version starts from -42 (negative 42). The 42 is from the _The Hitchhiker's 
 
 This version is introduced (October 9th, 2019) to resolve a problem that Maskbook is using an unstable hash function to hash the Crypto Key and cause the shared key is lost.
 
-🎼4/4|`AESKeyEncrypted`|`iv`|`encryptedText`|`signature`|`publicShared`:||
+🎼4/4|`AESKeyEncrypted`|`iv`|`encryptedText`|`signature`|`authorPublicKey`|`publicShared`:||
 
 `AESKeyEncrypted`: The encrypted AES key used to decrypt the message, encoded by base64. This key is only decryptable by the authors `LocalKey` (a local generated AES key) currently.
 
@@ -28,6 +28,8 @@ This version is introduced (October 9th, 2019) to resolve a problem that Maskboo
 `encryptedText`: The encrypted text, encoded by base64.
 
 `signature`: The signature signed by the author of the message, encoded by base64.
+
+`authorPublicKey`: Author's public key. (Optional)
 
 `publicShared`: An optional flag, if this flag is set, this post is publically shared to everyone using Maskbook. So the AES key of this post can be derived from the public message. **This mechanism is not used currently! This flag may be removed in the future**
 
