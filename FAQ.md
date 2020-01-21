@@ -1,3 +1,9 @@
-## How to report a bug 
+## How to report a bug?
 
 Follow this link to report a bug: [Report Bug](https://maskbook.com/links/?report-bug).
+
+## Why is there a strange link in my tweet?
+
+This is called "Magic URL" in our glossary.
+
+Twitter has a length limit for tweets but the limit can be bypassed. For a link which is as long as 400 characters, since Twitter compresses the link into a "t.co" short link, the length of the short link is considered in terms of length limit of tweets. By conjuring a magic URL, we are able to contain sufficient information in one tweet.
