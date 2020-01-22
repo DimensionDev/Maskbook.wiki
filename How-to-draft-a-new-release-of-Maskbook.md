@@ -45,8 +45,8 @@ The new release will be based on the `master` branch. Let's assume the new versi
 - Run `conventional-changelog -p angular -r 0` to generate the change log. You may want to pipe it to the clipboard like `conventional-changelog -p angular -r 0 | clip`.
 - Run `git flow finish`
 - (Git flow will open an editor. Write the tag version: ) `1.42.0` (**DO NOT** add a "v" prefix! Then save the file.)
-- (On the `master` branch, run): `git push`
-- (On the `released` branch, run): `git push`
+- (On the `master` branch, run): `git push --tags`
+- (On the `released` branch, run): `git push --tags`
 - Wait for the CI task on the `released` branch complete. See https://github.com/DimensionDev/Maskbook/commits/released
 - Checkout the https://github.com/DimensionDev/Maskbook/releases page, edit the release, add changelog to it.
 - Release the draft.
@@ -68,8 +68,8 @@ The hotfix will be based on the `released` branch. Let's assume the new version 
 - **Remove** the ./.git/hooks folder (because the commit linter will break the git flow CLI)
 - Run `git flow hotfix finish 1.42.1`
 - (Git flow will open an editor. Write the tag version: ) `1.42.1` (**DO NOT** add a "v" prefix! Then save the file.)
-- (On the `master` branch, run): `git push`
-- (On the `released` branch, run): `git push`
+- (On the `master` branch, run): `git push --tags`
+- (On the `released` branch, run): `git push --tags`
 - Wait for the CI task on the `released` branch complete. See https://github.com/DimensionDev/Maskbook/commits/released
 - Checkout the https://github.com/DimensionDev/Maskbook/releases page, edit the release, add changelog to it.
 - Release the draft.
