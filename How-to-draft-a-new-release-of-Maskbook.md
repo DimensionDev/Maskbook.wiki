@@ -1,4 +1,4 @@
-You should have `git flow` setuped (See Appendix A) to release Maskbook.
+You should set up `git flow` (See Appendix A) first to release Maskbook.
 
 # Draft a new release
 
