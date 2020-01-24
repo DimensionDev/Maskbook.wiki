@@ -2,7 +2,7 @@
 
 Follow this link to report a bug: [Report Bug](https://maskbook.com/links/?report-bug).
 
-## Why Maskbook recommend user publish public key in the bio? 
+## Why Maskbook recommend users publish their public keys in their bio?
 
 
 
