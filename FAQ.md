@@ -2,6 +2,9 @@
 
 Follow this link to report a bug: [Report Bug](https://maskbook.com/links/?report-bug).
 
+## Why do Maskbook recommend user post public key in the bio? 
+
+
 ## Why is there a strange link in my tweet?
 
 This is called "Magic URL" in our glossary.
