@@ -2,7 +2,7 @@
 
 Follow this link to report a bug: [Report Bug](https://maskbook.com/links/?report-bug).
 
-## Why Maskbook recommends users to publish their public keys in their bio?
+## Why does Maskbook recommend users to publish their public keys in their bio?
 
 Maskbook will generate a key pair for each user. The encryption algorithm (ecliptic curve cryptography) we use is compatible with Bitcoin, Ethereum, PGP, and so on. The public key generated is your unique identifier & your ETH address. Placing your public key in your bio is highly recommended but required. You can still post encrypted post, claim red packet🧧 without publishing your public key, but others may not send you encrypted post or cryptocurrency directly since without your public key, they don't know who is the recipient.
 
