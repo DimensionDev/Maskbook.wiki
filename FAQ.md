@@ -4,7 +4,7 @@ Follow this link to report a bug: [Report Bug](https://maskbook.com/links/?repor
 
 ## Why Maskbook recommend users publish their public keys in their bio?
 
-Maskbook will generate a key pair for every user. The encryption algorithm （Elliptic Curve Cryptography） we use is compatible with Bitcoin, Ethereum, PGP, etc. The public key generated is your unique identifier similar to your ETH address. Publish your public key in your bio is recommended but required. You can still post encrypted post, claim red packet🧧 without publish your pub key, but others may not send you encrypted post since they don't know your public key (who is the recipient).  
+Maskbook will generate a key pair for each user. The encryption algorithm (ecliptic curve cryptography) we use is compatible with Bitcoin, Ethereum, PGP, and so on. The public key generated is your unique identifier similar to your ETH address. Placing your public key in your bio is highly recommended but required. You can still post encrypted post, claim red packet🧧 without publishing your public key, but others may not send you encrypted post or cryptocurrency directly since without your public key, they don't know who is the recipient.
 
 ## Why is there a strange link in my tweet?
 
