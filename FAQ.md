@@ -1,6 +1,7 @@
 ## How to report a bug?
 
 For features related with cryptocurrency, red packet🧧 etc: [FAQ: Cryptocurrency Features](https://github.com/DimensionDev/Maskbook/wiki/FAQ:-Cryptocurrency-Features) 
+
 Follow this link to report a bug: [Report Bug](https://maskbook.com/links/?report-bug).
 
 ## Why does Maskbook recommend users to publish their public keys in their bio?
