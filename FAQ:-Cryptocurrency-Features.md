@@ -5,3 +5,7 @@
 The Ethereum network charges a transaction maker a small "gas fee" for recording a transaction permanently on it. The publisher pays a small gas fee to deploy a Red Packet on the Ethereum network, and the receiver pays another small gas fee to publish a collection operation (which results in the collection being fulfilled).
 
 See [Ethereum.org](https://ethereum.org/) for more details.
+
+## Why the red packet status is always pending?
+
+Pending means that people are competing to claim the red packet at the same time and you will able to see if you are the winner after the transaction is validated (depending on the confirmation time of Ethereum blockchain). Wish you the best of luck!
