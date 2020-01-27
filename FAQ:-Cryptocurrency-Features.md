@@ -16,7 +16,7 @@ Pending means that people are competing to claim the red packet at the same time
 
 Click on the _Maskbook_ button - _Enter Dashboard_ - Go to _Wallet_ - _Setting_ Button - _Backup_
 
-![](https://i.imgur.com/k1I8H65.png)
+![](https://i.imgur.com/nfvISXY.png)
 
 
 
