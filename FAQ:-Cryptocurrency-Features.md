@@ -12,11 +12,13 @@ Pending means that people are competing to claim the red packet at the same time
 
 # Wallet
 
-## How can I export my wallet private key?
+## How can I export my wallet?
 
 Click on the _Maskbook_ button - _Enter Dashboard_ - Go to _Wallet_ - _Setting_ Button - _Backup_
 
-![](https://i.imgur.com/nfvISXY.png)
+![](https://i.imgur.com/rb484Dj.png)
 
+You can export your wallet key in the form of **mnemonic phrases**('seed words' or 'recovery phrases') or **private key**.
 
+![](https://i.imgur.com/8l6CVkY.png)
 
