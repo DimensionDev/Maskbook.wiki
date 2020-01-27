@@ -9,3 +9,14 @@ See [Ethereum.org](https://ethereum.org/) for more details.
 ## Why the red packet status is always pending?
 
 Pending means that people are competing to claim the red packet at the same time and you will able to see if you are the winner after the transaction is validated (depending on the confirmation time of Ethereum blockchain). Wish you the best of luck!
+
+# Wallet
+
+## How can I export my wallet private key?
+
+Click on the _Maskbook_ button - _Enter Dashboard_ - Go to _Wallet_ - _Setting_ Button - _Backup_
+
+![](https://i.imgur.com/k1I8H65.png)
+
+
+
