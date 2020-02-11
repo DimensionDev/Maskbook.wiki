@@ -106,6 +106,18 @@ Version tag prefix? []
 ####################### ^ write "v" here
 ```
 
+OR
+
+```bash
+git config gitflow.branch.master released
+git config gitflow.branch.develop master
+git config gitflow.prefix.feature feature/
+git config gitflow.prefix.release release/
+git config gitflow.prefix.hotfix hotfix/
+git config gitflow.prefix.support support/
+git config gitflow.prefix.versiontag v
+```
+
 # Appendix B: Upload the release to Chrome & Firefox store
 
 ## Chrome:
