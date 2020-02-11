@@ -34,7 +34,7 @@ The new release will be based on the `master` branch. Let's assume the new versi
 - [ ] Release on the Firefox Addon
 
 # Release on GitHub
-- [ ] changelog
+- [ ] Changelog
     - [ ] Release on Github
 ```
 - Test the release. If there is any bug, fix it directly on the `release/1.42.0` branch. Fixes will be included in master after the release finished.
@@ -117,6 +117,8 @@ git config gitflow.prefix.hotfix hotfix/
 git config gitflow.prefix.support support/
 git config gitflow.prefix.versiontag v
 ```
+
+See [Homebrew/homebrew-core#8471](https://github.com/Homebrew/homebrew-core/issues/8471) Deprecate git-flow and use git-flow-avh instead
 
 # Appendix B: Upload the release to Chrome & Firefox store
 
