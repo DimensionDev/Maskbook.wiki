@@ -1,15 +1,15 @@
 ## How to report a bug?
 
-For features related with cryptocurrency, red packet🧧 etc: [FAQ: Cryptocurrency Features](https://github.com/DimensionDev/Maskbook/wiki/FAQ:-Cryptocurrency-Features) 
+Follow **this link** to report a bug: [Report Bug](https://maskbook.com/links/?report-bug).
 
-Follow this link to report a bug: [Report Bug](https://maskbook.com/links/?report-bug).
+However, if you have any problem with cryptocurrency-related features (e.g. Ethereum Red Packet 🧧), please read [FAQ: Cryptocurrency Features](https://github.com/DimensionDev/Maskbook/wiki/FAQ:-Cryptocurrency-Features) instead.
 
 ## Why does Maskbook recommend users to publish their public keys in their bio?
 
-Maskbook will generate a key pair for each user. The encryption algorithm (ecliptic curve cryptography) we use is compatible with Bitcoin, Ethereum, PGP, and so on. The public key generated is your unique identifier & your ETH address. Placing your public key in your bio is recommended but not required. You can still post encrypted post, claim red packet🧧 without publishing your public key, but others may not send you encrypted post or cryptocurrency directly since without your public key, they don't know who is the recipient.
+Maskbook will generate a key pair for each user. The encryption algorithm (ecliptic curve cryptography) we use is compatible with Bitcoin, Ethereum, PGP, and so on. The public key generated is your unique identifier & your ETH address. Placing your public key in your bio is recommended but not required. You can still publish encrypted posts and claim Ethereum Red Packets without publishing your public key, but others may not send you encrypted post or cryptocurrency directly, since they cannot know who is the recipient unless they know your public key.
 
 ## Why is there a strange link in my tweet?
 
-This is called "Magic URL" in our glossary. You **don't need to click** on that link (you will likely get '404').
+This is called "Magic URL" in our glossary. You **do not need to click** it. It will presumbaly lead you to a 404 error page.
 
-Twitter has a length limit for tweets but the limit can be bypassed. For a link which is as long as 400 characters, since Twitter compresses the link into a "t.co" short link, the length of the short link is considered in terms of length limit of tweets. By conjuring a magic URL, we are able to contain sufficient information in one tweet.
+Twitter has a length limit for tweets but the limit can be bypassed. For a link which is as long as 400 characters, since Twitter compresses the link into a "t.co" short link, the length of the short link (instead of the original link) is considered in terms of length limit of tweets. By conjuring a Magic URL, we are able to contain sufficient information in one tweet. But well, you should still avoid writing too many words in one post.
