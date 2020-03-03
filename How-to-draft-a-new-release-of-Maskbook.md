@@ -95,9 +95,13 @@ This is a normal pull request to make sure all changes in the master-android is 
 - [ ] This version is work for Android
 
 ## Note
+- This PR will update the Maskbook version on Android to the latest version.
+
 - By approving this pull request, you agree to replace the current `master-android` branch with this branch.
 
 - This branch contains all changes from both `master` and `master-android`
+
+- If there is any bug, fix it and push it to this branch. Then it will merge into both `master` and `master-android`. (With this PR and another PR from this branch => `master` branch)
 ```
 
 - Following steps to be done.
