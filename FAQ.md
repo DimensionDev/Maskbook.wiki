@@ -8,6 +8,10 @@ However, if you have any problem with cryptocurrency-related features (e.g. Ethe
 
 Maskbook will generate a keypair for each user. The keypair type (for nerds: "ECDH+ECDSA over SECP256K1") we use is compatible with Bitcoin, Ethereum, OpenPGP, and other major asymmetric cryptography applications. The public key generated is your unique identifier (and is a valid representation of an Ethereum wallet). Placing your public key in your bio is highly recommended but not required. You can still publish encrypted posts and claim Ethereum Red Packets without publishing your public key, but others may not send you encrypted post or cryptocurrency directly, since they cannot know who is the recipient unless they know your public key.
 
+## How does a recipient read an encrypted post?
+
+As a selected recipient of an encrypted post, the recipient may be abled to decrypt the post when they browse the social network webpage. The decryption is automatic. Maskbook will automatically show the decrypted content and replace the ciphertext in the webpage, when the recipient scrolls sees the post.
+
 ## Why is there a strange link in my tweet?
 
 This is called "Magic URL" in our glossary. You **do not need to click** it. It will presumbaly lead you to a 404 error page.
