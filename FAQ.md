@@ -10,7 +10,7 @@ Maskbook will generate a keypair for each user. The keypair type (for nerds: "EC
 
 ## How does a recipient read an encrypted post?
 
-As a selected recipient of an encrypted post, the recipient may be abled to decrypt the post when they browse the social network webpage. The decryption is automatic. Maskbook will automatically show the decrypted content and replace the ciphertext in the webpage, when the recipient scrolls sees the post.
+As a selected recipient of an encrypted post, the recipient may be able to decrypt the post when seeing a webpage which contains the post. The decryption is automatic. Maskbook will automatically show the decrypted content and replace the ciphertext in the webpage, when the recipient scrolls sees the post.
 
 ## Why is there a strange link in my tweet?
 
