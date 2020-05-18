@@ -4,5 +4,5 @@ Our tasks include:
 
 * Plugin System in Maskbook
   * https://www.github.com/DimensionDev/Maskbook/issues/1091
-  * Typescript, React
+  * Typescript, React, WebAssembly
   * Contact: yisiliu@gmail.com @yisiliu
