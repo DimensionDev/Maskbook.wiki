@@ -24,7 +24,7 @@
 
      `Maskbook` 现在有两种 `payload` 的模式，第一种是**纯文字**的 `payload`，格式是 `base64` encoded 的加密文本，例如 `https://www.google.co.in/%204/4.UN3m8PThWagRN/YaV4HBFVZhmzU-wuIzD1Yugjm7JAPg1BgX9UilZl5jlHp0YsRs2cRu+lNTisyp1J45zvXoSD1fzbsK8+2Do5itncakns29P3BzH8YJACmG64G6tNikZP5oEme+W/to9wv1C43aSTs9rY1F8mFCwimOsZvki1+FN6LuItO3cX/1.NdahzvHRaBdRMI5gQvT5tg_=.27WQHRwyEwW8QwhIR0oOcPU9fbR35j8vKumBMyupnQ==.y5402vqUQoQub+RKHofpxgmQtetSiRwumF4KXaL/l5rmOHHRJBTL9YcZOjz39WtJAgbdg+iYsJdq5gm3MwWAXQ==.Ao+TblKN40/JUXl4B1HsISVoJc5gSVBYCXiolhxa8D5Q.0%40`(注：在 `Facebook` 中，没有字数限制，所以会直接将 `payload` 放入 post 中，但是在 `Twitter` 上由于有严格的字数限制，所以我们采用了基于 `url` 的 hack [#198](https://github.com/DimensionDev/Maskbook/issues/198))；另一种是**图片模式**，是基于**快速傅立叶变换（fft）**的一种方法，将密文隐写到图片中，做到更加美观的效果，目前的实现可以在 [DimensionDev/Stego-JS](https://github.com/DimensionDev/Stego-JS)中看到。
       
-     目前的实现由于算法的限制，导致效果不甚理想，会有一些带有信息的`点`在图片中显示，并且不够稳定，没有办法在 `Facebook` 和 `Twitter` 中都可以抗平台压缩，导致信息缺失，具体细节可以在 [Open Source Promotion Plan - Summer 2020 Task 2](https://github.com/DimensionDev/Maskbook/issues/1097) 中看到。
+     目前的实现由于算法的限制，导致效果不甚理想，会有一些带有信息的`点`在图片中显示，并且不够稳定，没有办法在 `Facebook` 和 `Twitter` 中都可以抗平台压缩，导致信息缺失，具体细节可以在 [Open Source Promotion Plan - Summer 2020 Task 2](https://github.com/DimensionDev/Maskbook/issues/1107) 中看到。
 
      在这个 Task 中，我们希望大家能够跟我们一起调研各种抗压缩图片（或音频）隐写算法，使我们的图片模式更加的高效。
 
