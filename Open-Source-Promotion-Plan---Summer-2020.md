@@ -1,4 +1,4 @@
-欢迎来到 `Maskbook` 在 `开源之夏 暑期2020` 活动的主页，我们的项目有：
+欢迎来到 `Maskbook` 在 [开源之夏暑期2020](https://isrc.iscas.ac.cn/summer2020/?#/organisations/maskbook) 活动的主页，我们的项目有：
 
 * `Maskbook` 插件系统
 
