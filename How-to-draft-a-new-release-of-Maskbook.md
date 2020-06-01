@@ -1,52 +1,9 @@
-You should set up `git-flow` (See Appendix A) first to release Maskbook.
-
 # Draft a new release
 
-The new release will be based on the `master` branch. Let's assume the new version is 1.42.0.
-
-- Ensure the `master` branch and the `released` branch is up to date.
-- Run `git flow release start 1.42.0`
-- Change the project version to `1.42.0` in `package.json` and `src/manifest.json` then commit it (e.g.: https://github.com/DimensionDev/Maskbook/commit/fe8adb987d878eccb992d18d360eabc5b6be2986)
-- `git flow release publish` (Note: This doesn't "release" the next version, it just upload the branch to GitHub)
-- Go to `https://github.com/DimensionDev/Maskbook/compare/release/1.42.0?expand=1` to create a pull request (target: `master`)
-- Copy the following template to the pull request details:
-
-```markdown
-# Chrome Web Store
-- [ ] Install as a new user, set up Facebook
-- [ ] Install as a new user, set up Twitter
-- [ ] Install as a new user, set up Facebook, and Twitter
-- [ ] Set up in the last released version, then upgrade to this version (Can be omitted if there is nothing need to be "upgrade")
-- [ ] Install as a returning user
-- [ ] Release on the Chrome Web Store
-
-# Firefox Addon
-- [ ] Install as a new user, set up Facebook
-- [ ] Install as a new user, set up Twitter
-- [ ] Install as a new user, set up Facebook, and Twitter
-- [ ] Install as a returning user
-- [ ] Set up in the last released version, then upgrade to this version (Can be omitted if there is nothing need to be "upgrade")
-- [ ] (Firefox for Android) Install as a new user, set up Facebook
-- [ ] (Firefox for Android) Install as a new user, set up Twitter
-- [ ] (Firefox for Android) Install as a new user, set up Facebook, and Twitter
-- [ ] (Firefox for Android) Install as a returning user
-- [ ] (Firefox for Android) Setup in the last released version, then upgrade to this version (Can be omitted if there is nothing need to be "upgrade")
-- [ ] Release on the Firefox Addon
-
-# Release on GitHub
-- [ ] Changelog
-    - [ ] Release on Github
-```
-- Test the release. If there is any bug, fix it directly on the `release/1.42.0` branch. Fixes will be included in the master after the release finished.
+- Create a new issue with the "release" template.
+- Test the release. If there is any bug, fix it directly on the PR. Fixes will be included in the master after the release finished.
 - (...The step above may continue for days)
-- Ensure the `master` branch, `release/1.42.0` and the `released` branch is up to date.
-- **Remove** the ./.git/hooks folder (because the commit linter will break the git-flow CLI)
-- Ensure the npm package `conventional-changelog-cli` is installed globally on your machine to generate changelog (`npx` may work as well)
-- Run `conventional-changelog -p angular -r 0` to generate the changelog. You may want to pipe it to the clipboard like `conventional-changelog -p angular -r 0 | clip`.
-- Run `git flow finish`
-- (Git flow will open an editor. Write the tag version: ) `1.42.0` (**DO NOT** add a "v" prefix! Then save the file.)
-- (On the `master` branch, run): `git push --tags`
-- (On the `released` branch, run): `git push --tags`
+- Merge the PR
 - Wait for the CI task on the `released` branch complete. See https://github.com/DimensionDev/Maskbook/commits/released
 - Check out the https://github.com/DimensionDev/Maskbook/releases page, edit the release, add a changelog to it.
 - Release the draft.
@@ -55,21 +12,11 @@ The new release will be based on the `master` branch. Let's assume the new versi
 
 # Draft a hotfix on the current tag
 
-The hotfix will be based on the `released` branch. Let's assume the new version is 1.42.1.
-
-- Ensure the `master` branch and the `released` branch is up to date.
-- Run `git flow hotfix start 1.42.1`
-- Change the project version to `1.42.1` in `package.json` and `src/manifest.json` then commit it
-- `git flow hotfix publish`
-- Go to `https://github.com/DimensionDev/Maskbook/compare/hotfix/1.42.1?expand=1` to create a pull request (target: `released`)
-- Add bug fix directly on the `hotfix/1.42.1` branch.
+- Create a new issue with the "release" template, title **must** be "hotfix".
+- The bot will create 2 new PRs for it.
+- Add bug fix directly on the `hotfix/NEWVERSION` branch.
 - (...The step above may continue for days)
-- Ensure the `master` branch, `hotfix/1.42.1` and the `released` branch is up to date.
-- **Remove** the ./.git/hooks folder (because the commit linter will break the git-flow CLI)
-- Run `git flow hotfix finish 1.42.1`
-- (Git flow will open an editor. Write the tag version: ) `1.42.1` (**DO NOT** add a "v" prefix! Then save the file.)
-- (On the `master` branch, run): `git push --tags`
-- (On the `released` branch, run): `git push --tags`
+- Once it is ready, mark the PR as ready for review, the bot will do the rest of jobs.
 - Wait for the CI task on the `released` branch complete. See https://github.com/DimensionDev/Maskbook/commits/released
 - Check out the https://github.com/DimensionDev/Maskbook/releases page, edit the release, add a changelog to it.
 - Release the draft.
