@@ -14,6 +14,6 @@ As a selected recipient of an encrypted post, the recipient may be able to decry
 
 ## Why is there a strange link in my tweet?
 
-This is called "Magic URL" in our glossary. You **do not need to click** it. It will presumbaly lead you to a 404 error page.
+This is called "Magic URL" in our glossary. You **do not need to click** it. 
 
 Twitter has a length limit for tweets but the limit can be bypassed. For a link which is as long as 400 characters, since Twitter compresses the link into a "t.co" short link, the length of the short link (instead of the original link) is considered in terms of length limit of tweets. By conjuring a Magic URL, we are able to contain sufficient information in one tweet. But well, you should still avoid writing too many words in one post.
