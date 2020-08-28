@@ -4,7 +4,7 @@
 
 - [[Cooperative Friendship Discovery Mechanism]]
 - [[Saturation Key Retrieval Mechanism]]
-- [[UserGroup Membership Certificate]]
+- [[UserGroup Membership Certificate (Legacy)]]
 
 ## Interaction Design
 
