@@ -14,11 +14,10 @@ Pending means that people are competing to claim the red packet at the same time
 
 ## How can I import my wallet?
 
-Click on the _Maskbook_ button - _Enter Dashboard_ - Go to _Wallet_ - _Add Wallet_ - _Import_
+Click on the _Maskbook_ button - _Enter Dashboard_ - Go to _Wallet_ - _Import_
 
-![](https://i.imgur.com/MbeT7cY.png)
+![](https://i.imgur.com/7KixXnU.png)
 
-If you want to import your wallet by using **mnemonic phrases**('seed words' or 'recovery phrases') from other wallet (such as _MetaMask_), please **do not** type password (leave it blank). There are various ways of generating mnemonic phrase, if you type password, Maskbook Wallet may not able to import your external mnemonic phrases successfully.
 
 
 ## How can I export my wallet?
