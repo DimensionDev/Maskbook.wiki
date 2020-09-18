@@ -6,9 +6,9 @@ Follow **this link** to report a bug: [Report Bug](https://maskbook.com/links/?r
 
 However, if you have any problem with cryptocurrency-related features (e.g. Ethereum Red Packet 🧧), please read [FAQ: Cryptocurrency Features](https://github.com/DimensionDev/Maskbook/wiki/FAQ:-Cryptocurrency-Features) instead.
 
-## Why does Maskbook recommend users to publish their public keys in their bio?
+## Why some Maskbook users publish their public keys in their bio?
 
-Maskbook will generate a keypair for each user. The keypair type (for nerds: "ECDH+ECDSA over SECP256K1") we use is compatible with Bitcoin, Ethereum, OpenPGP, and other major asymmetric cryptography applications. The public key generated is your unique identifier (and is a valid representation of an Ethereum wallet). Placing your public key in your bio is highly recommended but not required. You can still publish encrypted posts and claim Ethereum Red Packets without publishing your public key, but others may not send you encrypted post or cryptocurrency directly, since they cannot know who is the recipient unless they know your public key.
+Maskbook will generate a keypair for each user. The keypair type (for nerds: "ECDH+ECDSA over SECP256K1") we use is compatible with Bitcoin, Ethereum, OpenPGP, and other major asymmetric cryptography applications. The public key generated is your unique identifier (and is a valid representation of an Ethereum wallet). You can still publish encrypted posts and claim Ethereum Red Packets without publishing your public key, but others may not send you encrypted post or cryptocurrency directly, since they cannot know who is the recipient unless they know your public key directly.
 
 ## How does a recipient read an encrypted post?
 
