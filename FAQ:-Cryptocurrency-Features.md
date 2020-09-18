@@ -23,11 +23,13 @@ If you want to import your wallet by using **mnemonic phrases**('seed words' or 
 
 ## How can I export my wallet?
 
-Click on the _Maskbook_ button - _Enter Dashboard_ - Go to _Wallet_ - _Setting_ Button - _Backup_
+Click on the _Maskbook_ button - _Enter Dashboard_ -  _Wallet_ 
 
-![](https://i.imgur.com/rb484Dj.png)
+![](https://i.imgur.com/D1Yx31v.png)
+
+
 
 You can export your wallet key in the form of **mnemonic phrases**('seed words' or 'recovery phrases') or **private key**. We recommend you export your wallet by **private key**.
 
-![](https://i.imgur.com/8l6CVkY.png)
+![](https://i.imgur.com/Ci6tlpe.png)
 
