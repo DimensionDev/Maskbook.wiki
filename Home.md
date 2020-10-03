@@ -8,6 +8,6 @@
 
 ## Interaction Design
 
-- [[Maskbook on Facebook]]
+- [[Mask Network on Facebook]]
 
 ## Implementations
