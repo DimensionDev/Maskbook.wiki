@@ -1,5 +1,7 @@
 # Documentations
 
+- [[Introductions Written by Community]]
+
 ## Mechanisms
 
 - [[Cooperative Friendship Discovery Mechanism]]
