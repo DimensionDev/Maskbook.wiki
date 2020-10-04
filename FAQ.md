@@ -1,5 +1,3 @@
-For Japanese version written by community: [Maskbook-Mitome](https://mitome.in/sns/maskbook.html)
-
 ## How to report a bug?
 
 Follow **this link** to report a bug: [Report Bug](https://maskbook.com/links/?report-bug).
