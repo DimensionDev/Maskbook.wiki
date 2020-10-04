@@ -24,7 +24,7 @@ Click on the _Maskbook_ button - _Enter Dashboard_ - Go to _Wallet_ - _Import_
 
 Click on the _Maskbook_ button - _Enter Dashboard_ -  _Wallet_ 
 
-![](https://i.imgur.com/D1Yx31v.png)
+![](https://i.imgur.com/dJVIuq1.png)
 
 
 
