@@ -14,7 +14,7 @@ As a selected recipient of an encrypted post, the recipient may be able to decry
 
 ![](https://i.imgur.com/mYlHOJa.png)
 
-## Why is there a strange link in my tweet?
+## Why is there a strange link in my `encrypted` tweet?
 
 This is called "Magic URL" in our glossary. You **do not need to click** it. 
 
