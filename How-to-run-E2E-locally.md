@@ -13,7 +13,7 @@ The E2E testing process runs in production. Since real SNS accounts should be pr
 
 ## Build for E2E
 
-Because of some restrictions of the puppeteer. We should provide a modified build (with all shadow roots created in open mode) for it. To create that kind of build run scripts with the `:e2e` suffix. Eg. for E2E modified production build use `npm run build:e2e`, for E2E modified development build use `npm run start:e2e`.
+Because of the restriction of Puppeteer. We should provide a modified build (with all shadow roots created in open mode) for it. To create that kind of build run scripts with the `-e2e` suffix. Eg. for production build use `npm run build-e2e`, for development build use `npm run start-e2e`.
 
 ## Run
 
