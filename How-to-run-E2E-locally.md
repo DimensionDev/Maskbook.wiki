@@ -9,7 +9,7 @@ rm -rf node_modules && env PUPPETEER_SKIP_DOWNLOAD=true npm i --force
 
 ## Configuration
 
-The E2E testing process runs in production. Since real SNS accounts should be provided to login and run testing cases. To specific SNS accounts, you should create a copy of the `.env/e2e-template` under the `.env/` folder. The copy configuration should be named in `e2e-[mode]` pattern. Eg. if you wanna run E2E with the production build of the plugin. Create a file `.env/e2e-production`. For developing build create a file `.env/e2e-test` instead.
+The E2E testing process runs in production. Since real SNS accounts should be provided to login and run testing cases. To specific SNS accounts, you should create a copy of the `.env/e2e-template` under the `.env/` folder. The copy configuration should be named in `e2e-[mode]` pattern. Eg. if you wanna run E2E with the production build of the plugin. Create a file `.env/e2e-production`. For developing build create a file `.env/e2e-development` instead.
 
 **Don't trace your local configuration with git. Otherwise, you may leak your personal accounts to Github.**
 
