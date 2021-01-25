@@ -17,6 +17,7 @@ Because of some restrictions of the puppeteer. We should provide a modified buil
 
 ## Run
 
-```
-
+```bash
+env target=E2E env CHROMIUM_PATH=/path/to/Chromium.app/Contents/MacOS/Chromium npm run test:e2e # run all testing cases
+env target=E2E env CHROMIUM_PATH=/path/to/Chromium.app/Contents/MacOS/Chromium npm run test:e2e [name] # run all testing cases with name filter
 ```
