@@ -2,4 +2,6 @@ If you do updates related to the background page. You should refresh the backgro
 
 1. Open the extension page, for Mask Network it's chrome://extensions/?id=jkoeaghipilijlahjplgbfiocjhldnap.
 2. Click the background link in the "Inspect Views" section, then a DevTools panel will be opened.
-3. Press the refresh page shortcut or execute `window.reload()` in the console. The console is also the place where background error messages were printed.
+3. Press the refresh page shortcut or execute `window.reload()` in the console.
+4. Head back to twitter.com or facebook.com do page refreshing again.
+5. :tada: Everything update to date.
