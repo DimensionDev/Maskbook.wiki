@@ -1,3 +1,5 @@
+Warning: This mechanism is not implemented yet and it is a draft.
+
 # Purpose
 
 Every group of users, virtual or real, static or dynamic, should be identifiable across every node of the network and every member of the group should be able to retrieve necessary keys to decrypt the contents which they legitimately qualify decrypting by providing certain proof of their membership of the group.
