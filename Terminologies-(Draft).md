@@ -4,9 +4,13 @@ The private person who ultimately manages and controls things. Nothing to implem
 
 # Device (Imoto)
 
+Warning: This mechanism is not implemented yet and it is a draft.
+
 One user may own multiple devices. We need some synchronization.
 
 # Misakanet
+
+Warning: This mechanism is not implemented yet and it is a draft.
 
 All devices of one user should consist of one misakanet. Devices in the same misakanet should have some communication mechanism.
 
