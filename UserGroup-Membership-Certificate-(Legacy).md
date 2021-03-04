@@ -1,3 +1,5 @@
+Warning: This mechanism is not implemented yet and it is a draft.
+
 # Summary
 
 Bob, as a friend of Alice, is automatically granted the right to get the AES keys which can decrypt the posts of Alice, because Alice told the world that whoever that can prove their ownership of the Facebook account of Bob can get them. This is a proof of membership of Bob in the UserGroup whose construction is "all friends of Alice".
