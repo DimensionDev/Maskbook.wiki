@@ -1,3 +1,5 @@
+Warning: This mechanism is not implemented yet and it is a draft.
+
 # Background
 
 Suppose Alice is a user of Maskbook, and Bob her friend.
