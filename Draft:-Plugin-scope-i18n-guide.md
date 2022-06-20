@@ -1,6 +1,6 @@
 Write i18n translates in `packages/mask/src/plugins/<plugin-folder>/locales`.
 
-Add i18n config in for the plugin in  `<ROOT>/.i18n-codegen.json` file, and execute `npx gulp i18n-codegen` for ts typing and runtime code, and do it once you add/remove translate keys in locale file.
+Add i18n config in for the plugin in  `<ROOT>/.i18n-codegen.json` file, and execute `npx gulp i18n-codegen` for generating ts typing and runtime code, and do it once you add/remove translate keys in locale file.
 
 Make sure the namespace is same to the id of the plugin. 
 
