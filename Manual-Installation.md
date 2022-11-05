@@ -1,6 +1,6 @@
 # Step 1: Download latest extension
 
-You can download the latest extension at [https://maskbook.com/download-latest/](https://maskbook.com/download-latest/).
+You can download the latest extension at [https://mask.io/download-links/](https://mask.io/download-links/).
 
 # Step 2: Unzip the .zip file
 
