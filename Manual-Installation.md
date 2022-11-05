@@ -1,6 +1,6 @@
 # Step 1: Download latest extension
 
-You can download the latest extension at [https://mask.io/download-links/](https://mask.io/download-links/).
+You can download the latest extension at [https://github.com/DimensionDev/Maskbook/releases](https://github.com/DimensionDev/Maskbook/releases).
 
 # Step 2: Unzip the .zip file
 
